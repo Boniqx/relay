@@ -1,0 +1,12 @@
+{
+  "name": "relay-desk-browser-checks",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Only the tests need Node. Relay serves native browser modules.",
+  "scripts": {
+    "test": "./check-browser.sh"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

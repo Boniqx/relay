@@ -1,0 +1,13 @@
+.local/
+*.sqlite3*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.log
+.DS_Store
+
+.env*
+evidence/
+relay/raster-provider.json
+node_modules/
+.venv/

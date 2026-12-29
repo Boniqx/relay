@@ -1,0 +1,10 @@
+# Versions used on the local workstation. Nothing is installed by launch.sh.
+fastapi==0.165.1
+starlette==1.10.0
+pydantic==2.14.4
+uvicorn==0.55.0
+cryptography==50.0.2
+# Test environment
+pytest==9.2.0
+httpx2==2.17.1
+httpx==0.29.0
